@@ -783,7 +783,7 @@ public void ShowMenu(int target, int client, BossData boss, AbilityData ability,
 			}
 			else
 			{
-				Format(buffer2, sizeof(buffer2), "%t", "Previous");
+				Format(buffer2, sizeof(buffer2), "%t", "Previous", target);
 				
 				if(i >= var1)	// Not enough items for a new page
 				{
@@ -802,7 +802,7 @@ public void ShowMenu(int target, int client, BossData boss, AbilityData ability,
 				}
 			}
 			
-			Format(buffer2, sizeof(buffer2), "%t", "Next");
+			Format(buffer2, sizeof(buffer2), "%t", "Next", target);
 			menu.InsertItem(i + 1, "@", buffer2);		// 9. Next
 			menu.InsertItem(i + 2, NULL_STRING, NULL_STRING, ITEMDRAW_SPACER);	// 0. 
 			var1 += 3;
