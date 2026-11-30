@@ -490,13 +490,13 @@ public void ShowMenu(int target, int client, BossData boss, AbilityData ability,
 	if(!GetBossNameCfg(boss, buffer1, sizeof(buffer1), lang))
 		GetClientName(client, buffer1, sizeof(buffer1));
 	
-	Format(buffer1, sizeof(buffer1), "%s\n%t\n", buffer1, "Boss HP", alive ? GetClientHealth(client) : 0, GetClientMaxHealth(client));
+	Format(buffer1, sizeof(buffer1), "%s\n%T\n", buffer1, "Boss HP", target, alive ? GetClientHealth(client) : 0, GetClientMaxHealth(client));
 	
 	int var1 = boss.GetInt("lives", 1);
 	if(var1 > 1)
 	{
 		int lives = alive ? boss.GetInt("livesleft", 1) : 0;
-		Format(buffer1, sizeof(buffer1), "%s%t\n", buffer1, "Boss Lives", lives, var1);
+		Format(buffer1, sizeof(buffer1), "%s%T\n", buffer1, "Boss Lives", target, lives, var1);
 	}
 	
 	static char buffer2[64];
@@ -783,7 +783,7 @@ public void ShowMenu(int target, int client, BossData boss, AbilityData ability,
 			}
 			else
 			{
-				Format(buffer2, sizeof(buffer2), "%t", "Previous");
+				Format(buffer2, sizeof(buffer2), "%T", "Previous", target);
 				
 				if(i >= var1)	// Not enough items for a new page
 				{
@@ -802,7 +802,7 @@ public void ShowMenu(int target, int client, BossData boss, AbilityData ability,
 				}
 			}
 			
-			Format(buffer2, sizeof(buffer2), "%t", "Next");
+			Format(buffer2, sizeof(buffer2), "%T", "Next", target);
 			menu.InsertItem(i + 1, "@", buffer2);		// 9. Next
 			menu.InsertItem(i + 2, NULL_STRING, NULL_STRING, ITEMDRAW_SPACER);	// 0. 
 			var1 += 3;
