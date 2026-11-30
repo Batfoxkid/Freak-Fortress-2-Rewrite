@@ -490,13 +490,13 @@ public void ShowMenu(int target, int client, BossData boss, AbilityData ability,
 	if(!GetBossNameCfg(boss, buffer1, sizeof(buffer1), lang))
 		GetClientName(client, buffer1, sizeof(buffer1));
 	
-	Format(buffer1, sizeof(buffer1), "%s\n%t\n", buffer1, "Boss HP", target, alive ? GetClientHealth(client) : 0, GetClientMaxHealth(client));
+	Format(buffer1, sizeof(buffer1), "%s\n%T\n", buffer1, "Boss HP", target, alive ? GetClientHealth(client) : 0, GetClientMaxHealth(client));
 	
 	int var1 = boss.GetInt("lives", 1);
 	if(var1 > 1)
 	{
 		int lives = alive ? boss.GetInt("livesleft", 1) : 0;
-		Format(buffer1, sizeof(buffer1), "%s%t\n", buffer1, "Boss Lives", target, lives, var1);
+		Format(buffer1, sizeof(buffer1), "%s%T\n", buffer1, "Boss Lives", target, lives, var1);
 	}
 	
 	static char buffer2[64];
