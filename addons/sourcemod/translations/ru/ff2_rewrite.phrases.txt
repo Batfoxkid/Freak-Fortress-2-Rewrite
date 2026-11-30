@@ -809,15 +809,15 @@
 	}
 	"Danmaku Rank Decreased Score Map"
 	{
-		"ru"		"Ранг{teamcolor}{1} {default}на {olive}{2} {default}понизился до {olive}{3}{default}! (Осталось{olive}{4}%% {default}из {olive}{5}%% {default}здоровья)"
+		"ru"		"Ранг {teamcolor}{1} {default}на {olive}{2} {default}понизился до {olive}{3}{default}! (Осталось {olive}{4}%% {default}из {olive}{5}%% {default}здоровья)"
 	}
 	"Danmaku Rank Saved Score"
 	{
-		"ru"		"Ранг{teamcolor}{1} {default}остался на {olive}{2}{default}! (Осталось{olive}{3}%% {default}из {olive}{4}%% {default}здоровья)"
+		"ru"		"Ранг {teamcolor}{1} {default}остался на {olive}{2}{default}! (Осталось {olive}{3}%% {default}из {olive}{4}%% {default}здоровья)"
 	}
 	"Danmaku Rank Saved Score Map"
 	{
-		"ru"		"Ранг{teamcolor}{1} {default}на {olive}{2} {default}остался на {olive}{3}{default}! (Осталось{olive}{4}%% {default}из {olive}{5}%% {default}здоровья)"
+		"ru"		"Ранг {teamcolor}{1} {default}на {olive}{2} {default}остался на {olive}{3}{default}! (Осталось {olive}{4}%% {default}из {olive}{5}%% {default}здоровья)"
 	}
 	"Danmaku Teleport Ready"
 	{
