@@ -3,1191 +3,1711 @@
 	"Prefix"
 	{
 		"en"		"{olive}[FF2]{default} "
+		"pt"		"{olive}[FF2]{default} "
+		"es"		"{olive}[FF2]{default} "
 	}
 	"Available Commands"
 	{
 		"en"		"ff2 - Main Menu\nff2boss - Boss Listing\nff2queue - View Boss Queue\nff2music - Music Settings\nff2voice - Toggle Boss Voicelines\nff2weapons - View Weapon Changes\nff2hud - Toggle Round Stats HUD\nff2modifier - Modifier Listing"
+		"pt"		"ff2 - Menu principal\nff2boss - Lista de bosses\nff2queue - Ver fila de bosses\nff2music - Configurações de música\nff2voice - Ativar/desativar falas dos bosses\nff2weapons - Ver mudanças nas armas\nff2hud - Ativar/desativar HUD de estatísticas\nff2modifier - Lista de modificadores"
+		"es"		"ff2 - Menú principal\nff2boss - Lista de bosses\nff2queue - Ver la fila de bosses\nff2music - Ajustes de música\nff2voice - Activar/desactivar voces de bosses\nff2weapons - Ver cambios de armas\nff2hud - Activar/desactivar HUD de estadísticas\nff2modifier - Lista de modificadores"
 	}
 	
 	"Boss Spawned As"
 	{
 		"#format"	"{1:N},{2:s},{3:d}"
 		"en"		"{teamcolor}{1} {default}became {olive}{2} {default}with {olive}{3} {default}HP."
+		"pt"		"{teamcolor}{1} {default}virou {olive}{2} {default}com {olive}{3} {default}de HP."
+		"es"		"{teamcolor}{1} {default}se transformó en {olive}{2} {default}con {olive}{3} {default}de HP."
 	}
 	"Boss Spawned As Lives"
 	{
 		"#format"	"{1:N},{2:s},{3:d},{4:d}"
 		"en"		"{teamcolor}{1} {default}became {olive}{2} {default}with {olive}{3} (x{4}) {default}HP."
+		"pt"		"{teamcolor}{1} {default}virou {olive}{2} {default}com {olive}{3} (x{4}) {default}de HP."
+		"es"		"{teamcolor}{1} {default}se transformó en {olive}{2} {default}con {olive}{3} (x{4}) {default}de HP."
 	}
 	"You Dealt Damage"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
 		"en"		"You dealt {olive}{1} {default}damage, healed {olive}{2} {default}health, and assisted in {olive}{3} {default}points."
+		"pt"		"Você causou {olive}{1} {default}de dano, curou {olive}{2} {default}de vida e fez {olive}{3} {default}pontos de assistência."
+		"es"		"Hiciste {olive}{1} {default}de daño, curaste {olive}{2} {default}de vida y sumaste {olive}{3} {default}puntos de asistencia."
 	}
 	"You Dealt Damage Hud"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
 		"en"		"You dealt {1} damage, healed {2} health, and assisted in {3} points."
+		"pt"		"Você causou {1} de dano, curou {2} de vida e fez {3} pontos de assistência."
+		"es"		"Hiciste {1} de daño, curaste {2} de vida y sumaste {3} puntos de asistencia."
 	}
 	"Top Damage Hud"
 	{
 		"#format"	"{1:s},{2:d},{3:s},{4:d},{5:s},{6:d}"
 		"en"		"1st: {1} - {2}\n2nd: {3} - {4}\n3rd: {5} - {6}"
+		"pt"		"1º: {1} - {2}\n2º: {3} - {4}\n3º: {5} - {6}"
+		"es"		"1º: {1} - {2}\n2º: {3} - {4}\n3º: {5} - {6}"
 	}
 	"Boss Had Health Left"
 	{
 		"#format"	"{1:s},{2:N},{3:d},{4:d}"
 		"en"		"{olive}{1} {default}({teamcolor}{2}{default}) had {olive}{3} {default}/ {olive}{4} {default}HP left."
+		"pt"		"{olive}{1} {default}({teamcolor}{2}{default}) ficou com {olive}{3} {default}/ {olive}{4} {default}de HP restante."
+		"es"		"{olive}{1} {default}({teamcolor}{2}{default}) quedó con {olive}{3} {default}/ {olive}{4} {default}de HP restante."
 	}
 	"Boss Had Health Left Hud"
 	{
 		"#format"	"{1:s},{2:N},{3:d},{4:d}"
 		"en"		"{1} ({2}) had {3} / {4} HP left."
+		"pt"		"{1} ({2}) ficou com {3} / {4} de HP restante."
+		"es"		"{1} ({2}) quedó con {3} / {4} de HP restante."
 	}
 	"Team Had Health Left Hud"
 	{
 		"#format"	"{1:t},{2:d},{3:d}"
 		"en"		"{1} had {2} / {3} HP left."
+		"pt"		"{1} ficou com {2} / {3} de HP restante."
+		"es"		"{1} quedó con {2} / {3} de HP restante."
 	}
 	"Team Had Players Left Hud"
 	{
 		"#format"	"{1:t},{2:d},{3:d}"
 		"en"		"{1} had {2} / {3} players alive."
+		"pt"		"{1} ficou com {2} / {3} jogadores vivos."
+		"es"		"{1} quedó con {2} / {3} jugadores vivos."
 	}
 	"Team 0"
 	{
 		"en"		"YLW Team"
+		"pt"		"Time YLW"
+		"es"		"Equipo YLW"
 	}
 	"Team 1"
 	{
 		"en"		"GRN Team"
+		"pt"		"Time GRN"
+		"es"		"Equipo GRN"
 	}
 	"Team 2"
 	{
 		"en"		"RED Team"
+		"pt"		"Time RED"
+		"es"		"Equipo RED"
 	}
 	"Team 3"
 	{
 		"en"		"BLU Team"
+		"pt"		"Time BLU"
+		"es"		"Equipo BLU"
 	}
 	"Team 4"
 	{
 		"en"		"GRN Team"
+		"pt"		"Time GRN"
+		"es"		"Equipo GRN"
 	}
 	"Team 5"
 	{
 		"en"		"YLW Team"
+		"pt"		"Time YLW"
+		"es"		"Equipo YLW"
 	}
 	"Point Unlocked"
 	{
 		"en"		"Control Point Unlocked"
+		"pt"		"Ponto de controle desbloqueado"
+		"es"		"Punto de control desbloqueado"
 	}
 	"Lost Life"
 	{
 		"#format"	"{1:s}"
 		"en"		"{1} has 1 life left!"
+		"pt"		"{1} está na última vida!"
+		"es"		"¡{1} está en su última vida!"
 	}
 	"Lost Lives"
 	{
 		"#format"	"{1:s},{2:d}"
 		"en"		"{1} has {2} lives left!"
+		"pt"		"{1} ainda tem {2} vidas!"
+		"es"		"¡A {1} le quedan {2} vidas!"
 	}
 	"Boss Lives Left"
 	{
 		"#format"	"{1:d},{2:d}"
 		"en"		"Lives: {1} / {2}"
+		"pt"		"Vidas: {1} / {2}"
+		"es"		"Vidas: {1} / {2}"
 	}
 	"Boss Rage Charge"
 	{
 		"#format"	"{1:d}"
 		"en"		"RAGE is not ready. {1}％"
+		"pt"		"RAGE carregando. {1}％"
+		"es"		"RAGE cargando. {1}％"
 	}
 	"Boss Rage Ready"
 	{
 		"#format"	"{1:d}"
 		"en"		"RAGE is ready! {1}％"
+		"pt"		"RAGE pronta! {1}％"
+		"es"		"¡RAGE lista! {1}％"
 	}
 	"Boss Rage Medic"
 	{
 		"en"		" | Call for Medic"
+		"pt"		" | Chame por Medic"
+		"es"		" | Llama a Médico"
 	}
 	"Boss Mobility Time"
 	{
 		"#format"	"{1:.1f}"
 		"en"		"Mobility is not ready. {1}s"
+		"pt"		"Mobilidade em recarga. {1}s"
+		"es"		"Movilidad en recarga. {1}s"
 	}
 	"Boss Mobility Charge"
 	{
 		"#format"	"{1:d}"
 		"en"		"Mobility is not ready. {1}％"
+		"pt"		"Mobilidade carregando. {1}％"
+		"es"		"Movilidad cargando. {1}％"
 	}
 	"Boss Jump Time"
 	{
 		"#format"	"{1:.1f}"
 		"en"		"Super Jump is not ready. {1}s"
+		"pt"		"Super Pulo em recarga. {1}s"
+		"es"		"Supersalto en recarga. {1}s"
 	}
 	"Boss Jump Charge"
 	{
 		"#format"	"{1:d}"
 		"en"		"Super Jump is not ready. {1}％"
+		"pt"		"Super Pulo carregando. {1}％"
+		"es"		"Supersalto cargando. {1}％"
 	}
 	"Boss Jump Ready"
 	{
 		"#format"	"{1:d}"
 		"en"		"Super Jump is ready. {1}％"
+		"pt"		"Super Pulo pronto. {1}％"
+		"es"		"Supersalto listo. {1}％"
 	}
 	"Boss Jump Look"
 	{
 		"en"		" | Look Upwards & Release"
+		"pt"		" | Olhe para cima e solte"
+		"es"		" | Mira hacia arriba y suelta"
 	}
 	"Boss Tele Time"
 	{
 		"#format"	"{1:.1f}"
 		"en"		"Teleport is not ready. {1}s"
+		"pt"		"Teleporte em recarga. {1}s"
+		"es"		"Teletransporte en recarga. {1}s"
 	}
 	"Boss Tele Charge"
 	{
 		"#format"	"{1:d}"
 		"en"		"Teleport is not ready. {1}％"
+		"pt"		"Teleporte carregando. {1}％"
+		"es"		"Teletransporte cargando. {1}％"
 	}
 	"Boss Tele Ready"
 	{
 		"#format"	"{1:d}"
 		"en"		"Teleport is ready. {1}％"
+		"pt"		"Teleporte pronto. {1}％"
+		"es"		"Teletransporte listo. {1}％"
 	}
 	"Boss Tele Look"
 	{
 		"en"		" | Look at Target & Release"
+		"pt"		" | Mire no destino e solte"
+		"es"		" | Apunta al destino y suelta"
 	}
 	"Boss Mobility Release"
 	{
 		"en"		" | And Release"
+		"pt"		" | E solte"
+		"es"		" | Y suelta"
 	}
 	"Boss Mobility 0"
 	{
 		"en"		" | Hold Primary Attack"
+		"pt"		" | Segure Ataque Primário"
+		"es"		" | Mantén Ataque Principal"
 	}
 	"Boss Click 0"
 	{
 		"en"		" | Press Primary Attack"
+		"pt"		" | Aperte Ataque Primário"
+		"es"		" | Presiona Ataque Principal"
 	}
 	"Boss Mobility 1"
 	{
 		"en"		" | Hold Jump"
+		"pt"		" | Segure Pular"
+		"es"		" | Mantén Saltar"
 	}
 	"Boss Click 1"
 	{
 		"en"		" | Press Jump"
+		"pt"		" | Aperte Pular"
+		"es"		" | Presiona Saltar"
 	}
 	"Boss Mobility 2"
 	{
 		"en"		" | Hold Duck"
+		"pt"		" | Segure Agachar"
+		"es"		" | Mantén Agacharse"
 	}
 	"Boss Click 2"
 	{
 		"en"		" | Press Duck"
+		"pt"		" | Aperte Agachar"
+		"es"		" | Presiona Agacharse"
 	}
 	"Boss Mobility 3"
 	{
 		"en"		" | Move Forward"
+		"pt"		" | Ande para Frente"
+		"es"		" | Avanza"
 	}
 	"Boss Click 3"
 	{
 		"en"		" | Press Forward"
+		"pt"		" | Aperte para frente"
+		"es"		" | Presiona Adelante"
 	}
 	"Boss Mobility 4"
 	{
 		"en"		" | Move Back"
+		"pt"		" | Ande para trás"
+		"es"		" | Retrocede"
 	}
 	"Boss Click 4"
 	{
 		"en"		" | Press Back"
+		"pt"		" | Aperte para trás"
+		"es"		" | Presiona Atrás"
 	}
 	"Boss Mobility 9"
 	{
 		"en"		" | Move Left"
+		"pt"		" | Ande para a esquerda"
+		"es"		" | Muévete a la izquierda"
 	}
 	"Boss Click 9"
 	{
 		"en"		" | Press Left"
+		"pt"		" | Aperte para a esquerda"
+		"es"		" | Presiona Izquierda"
 	}
 	"Boss Mobility 10"
 	{
 		"en"		" | Move Right"
+		"pt"		" | Ande para a direita"
+		"es"		" | Muévete a la derecha"
 	}
 	"Boss Click 10"
 	{
 		"en"		" | Press Right"
+		"pt"		" | Aperte para a direita"
+		"es"		" | Presiona Derecha"
 	}
 	"Boss Mobility 11"
 	{
 		"en"		" | Hold Secondary Attack"
+		"pt"		" | Segure Ataque Secundário"
+		"es"		" | Mantén Ataque Secundario"
 	}
 	"Boss Click 11"
 	{
 		"en"		" | Press Secondary Attack"
+		"pt"		" | Aperte Ataque Secundário"
+		"es"		" | Presiona Ataque Secundario"
 	}
 	"Boss Mobility 13"
 	{
 		"en"		" | Hold Reload"
+		"pt"		" | Segure Recarregar"
+		"es"		" | Mantén Recargar"
 	}
 	"Boss Click 13"
 	{
 		"en"		" | Press Reload"
+		"pt"		" | Aperte Recarregar"
+		"es"		" | Presiona Recargar"
 	}
 	"Boss Mobility 25"
 	{
 		"en"		" | Hold Special Attack"
+		"pt"		" | Segure Ataque Especial"
+		"es"		" | Mantén Ataque Especial"
 	}
 	"Boss Click 25"
 	{
 		"en"		" | Press Special Attack"
+		"pt"		" | Aperte Ataque Especial"
+		"es"		" | Presiona Ataque Especial"
 	}
 	"Current Stats Hud"
 	{
 		"#format"	"{1:d},{2:d},{3:d}"
 		"en"		"Damage: {1} | Healing: {2} | Assisting: {3}"
+		"pt"		"Dano: {1} | Cura: {2} | Assistência: {3}"
+		"es"		"Daño: {1} | Curación: {2} | Asistencia: {3}"
 	}
 	"Viewing Stats Hud"
 	{
 		"#format"	"{1:N},{2:d},{3:d},{4:d}"
 		"en"		"{1} - Damage: {2} | Healing: {3} | Assisting: {4}"
+		"pt"		"{1} - Dano: {2} | Cura: {3} | Assistência: {4}"
+		"es"		"{1} - Daño: {2} | Curación: {3} | Asistencia: {4}"
 	}
 	"Sapper Cooldown"
 	{
 		"#format"	"{1:d}"
 		"en"		"Sapper: {1}％"
+		"pt"		"Sabotador: {1}％"
+		"es"		"Sabotador: {1}％"
 	}
 	"RPS Queue Win"
 	{
 		"#format"	"{1:d},{2:N}"
 		"en"		"You won {olive}{1} {default}queue points from {teamcolor}{2}{default}!"
+		"pt"		"Você ganhou {olive}{1} {default}pontos de fila de {teamcolor}{2}{default}!"
+		"es"		"¡Le ganaste {olive}{1} {default}puntos de cola a {teamcolor}{2}{default}!"
 	}
 	"RPS Queue Lost"
 	{
 		"#format"	"{1:d},{2:N}"
 		"en"		"You lost {olive}{1} {default}queue points to {teamcolor}{2}{default}!"
+		"pt"		"Você perdeu {olive}{1} {default}pontos de fila para {teamcolor}{2}{default}!"
+		"es"		"¡Perdiste {olive}{1} {default}puntos de cola contra {teamcolor}{2}{default}!"
 	}
 	
 	"Preference Updated"
 	{
 		"en"		"Your preferences and queue points were updated."
+		"pt"		"Suas preferências e pontos de fila foram atualizados."
+		"es"		"Tus preferencias y puntos de cola se han actualizado."
 	}
 	"Next Pack Vote"
 	{
 		"en"		"Boss Pack for Freak Fortress 2:\n "
+		"pt"		"Pacote de Bosses do Freak Fortress 2:\n "
+		"es"		"Paquete de Bosses de Freak Fortress 2:\n "
 	}
 	"Next Pack Voted"
 	{
 		"#format"	"{1:s}"
 		"en"		"The next boss pack will be {olive}{1}"
+		"pt"		"O próximo pacote de bosses será {olive}{1}"
+		"es"		"El próximo paquete de bosses será {olive}{1}"
 	}
 	
 	"Command Selection"
 	{
 		"en"		"Boss Listing (/ff2boss)"
+		"pt"		"Lista de Bosses (/ff2boss)"
+		"es"		"Lista de Bosses (/ff2boss)"
 	}
 	"Command Queue"
 	{
 		"en"		"View Boss Queue (/ff2queue)"
+		"pt"		"Ver Fila de Bosses (/ff2queue)"
+		"es"		"Ver Cola de Bosses (/ff2queue)"
 	}
 	"Command Music"
 	{
 		"en"		"Music Settings (/ff2music)"
+		"pt"		"Configurações de Música (/ff2music)"
+		"es"		"Ajustes de Música (/ff2music)"
 	}
 	"Command Voice"
 	{
 		"en"		"Toggle Boss Voicelines (/ff2voice)"
+		"pt"		"Ativar/desativar Falas dos Bosses (/ff2voice)"
+		"es"		"Activar/desactivar Voces de Bosses (/ff2voice)"
 	}
 	"Command Weapon"
 	{
 		"en"		"View Weapon Changes (/ff2weapons)"
+		"pt"		"Ver Mudanças nas Armas (/ff2weapons)"
+		"es"		"Ver Cambios de Armas (/ff2weapons)"
 	}
 	"Command Hud"
 	{
 		"en"		"Toggle Round Stats HUD (/ff2hud)"
+		"pt"		"Ativar/desativar HUD de Estatísticas (/ff2hud)"
+		"es"		"Activar/desactivar HUD de Estadísticas (/ff2hud)"
 	}
 	"Command Difficulty"
 	{
 		"en"		"Modifier Listing (/ff2modifier)"
+		"pt"		"Lista de Modificadores (/ff2modifier)"
+		"es"		"Lista de Modificadores (/ff2modifier)"
 	}
 	
 	"Boss Voices Disabled"
 	{
 		"en"		"Boss voices are now disabled."
+		"pt"		"Falas dos bosses desativadas."
+		"es"		"Voces de los bosses desactivadas."
 	}
 	"Boss Voices Enabled"
 	{
 		"en"		"Boss voices are now enabled."
+		"pt"		"Falas dos bosses ativadas."
+		"es"		"Voces de los bosses activadas."
 	}
 	
 	"Queue Menu"
 	{
 		"en"		"FF2 Boss Queue\n "
+		"pt"		"Fila de Bosses do FF2\n "
+		"es"		"Fila de Bosses del FF2\n "
 	}
 	"Reset Queue Points"
 	{
 		"#format"	"{1:d}"
 		"en"		"{1} Queue Points"
+		"pt"		"{1} Pontos de Fila"
+		"es"		"{1} Puntos de Fila"
 	}
 	"Reset Queue Points Confirm"
 	{
 		"en"		"Reset your Queue Points?\n "
+		"pt"		"Zerar seus Pontos de Fila?\n "
+		"es"		"¿Reiniciar tus Puntos de Fila?\n "
 	}
 	
 	"Damage Hud Disabled"
 	{
 		"en"		"Round stats HUD is now disabled."
+		"pt"		"HUD de estatísticas da rodada desativado."
+		"es"		"HUD de estadísticas de la ronda desactivado."
 	}
 	"Damage Hud Enabled"
 	{
 		"en"		"Round stats HUD is now enabled."
+		"pt"		"HUD de estatísticas da rodada ativado."
+		"es"		"HUD de estadísticas de la ronda activado."
 	}
 	
 	"Add Points To"
 	{
 		"#format"	"{1:d},{2:t}"
 		"en"		"Gave {1} queue points to {2}."
+		"pt"		"{1} pontos de fila adicionados para {2}."
+		"es"		"{1} puntos de fila agregados a {2}."
 	}
 	"Remove Points From"
 	{
 		"#format"	"{1:d},{2:t}"
 		"en"		"Removed {1} queue points from {2}."
+		"pt"		"{1} pontos de fila removidos de {2}."
+		"es"		"{1} puntos de fila quitadosa de {2}."
 	}
 	
 	"Target must be boss"
 	{
 		"en"		"This command can only be used on Freak Fortress 2 boss players."
+		"pt"		"Este comando só pode ser usado em jogadores que são bosses do Freak Fortress 2."
+		"es"		"Este comando solo se puede usar con los jugadores que son bosses del Freak Fortress 2."
 	}
 	"Created Boss On"
 	{
 		"#format"	"{1:t}"
 		"en"		"Toggled being a boss on {1}."
+		"pt"		"Status de boss alternado para {1}."
+		"es"		"Estado de boss alternativo para {1}."
 	}
 	"Set Charge On"
 	{
 		"#format"	"{1:t}"
 		"en"		"Changed charge amount on {1}."
+		"pt"		"Carga alterada para {1}."
+		"es"		"Se cambió la carga de {1}."
 	}
 	
 	"Boss Override Command"
 	{
 		"en"		"FF2 Boss Override\n "
+		"pt"		"Forçar Boss do FF2\n "
+		"es"		"Forzar Boss de FF2\n "
 	}
 	"No Override"
 	{
 		"en"		"No Override"
+		"pt"		"Sem Substituição"
+		"es"		"Sin Sustitución"
 	}
 	"Boss Not Found"
 	{
 		"en"		"Boss not found"
+		"pt"		"Boss não encontrado"
+		"es"		"Boss no encontrado"
 	}
 	"Boss Overriden"
 	{
 		"#format"	"{1:s}"
 		"en"		"{1} will now be played next round"
+		"pt"		"{1} será o boss na próxima rodada"
+		"es"		"{1} será el boss en la próxima ronda"
 	}
 	"Boss No Access"
 	{
 		"#format"	"{1:s}"
 		"en"		"You don't have permission to select {1}"
+		"pt"		"Você não tem permissão para escolher {1}"
+		"es"		"No tienes permiso para elegir a {1}"
 	}
 	"No Boss Overriden"
 	{
 		"en"		"Removed queued boss override"
+		"pt"		"Removeu a substituição do boss na fila"
+		"es"		"Eliminada la sustitución del boss en la fila"
 	}
 	"No Description"
 	{
 		"en"		"No Description"
+		"pt"		"Sem Descrição"
+		"es"		"Sin Descripción"
 	}
 	
 	"Boss Selection Command"
 	{
 		"en"		"FF2 Boss Listing\n "
+		"pt"		"Lista de Bosses do FF2\n "
+		"es"		"Lista de Bosses de FF2\n "
 	}
 	"Clear Whitelist"
 	{
 		"en"		"Clear Whitelist"
+		"pt"		"Limpar lista de permitidos"
+		"es"		"Borrar lista de permitidos"
 	}
 	"Clear Blacklist"
 	{
 		"en"		"Clear Blacklist"
+		"pt"		"Limpar lista de bloqueados"
+		"es"		"Borrar lista de bloqueados"
 	}
 	"Clear All"
 	{
 		"en"		"Clear All"
+		"pt"		"Limpar tudo"
+		"es"		"Borrar todo"
 	}
 	"Whitelist All"
 	{
 		"en"		"Whitelist All"
+		"pt"		"Permitir todos"
+		"es"		"Permitir todos"
 	}
 	"Disable Playing Boss"
 	{
 		"en"		"Disable Playing Boss"
+		"pt"		"Não Jogar como Boss"
+		"es"		"No Jugar como Boss"
 	}
 	"Disable Playing Boss All"
 	{
 		"en"		"Disable Playing All Bosses"
+		"pt"		"Não Jogar com Nenhum Boss"
+		"es"		"No Jugar con Ningún Boss"
 	}
 	"Enable Playing Boss"
 	{
 		"en"		"Enable Playing Boss"
+		"pt"		"Jogar como Boss"
+		"es"		"Jugar como Boss"
 	}
 	"Enable Playing Boss All"
 	{
 		"en"		"Enable Playing All Bosses"
+		"pt"		"Jogar com Todos os Bosses"
+		"es"		"Jugar con Todos los Bosses"
 	}
 	"Boss No View"
 	{
 		"en"		"You may not have access to this boss or does not exist."
+		"pt"		"Você não tem acesso a este boss ou ele não existe."
+		"es"		"No tienes acceso a este boss o no existe."
 	}
 	"Charset No View"
 	{
 		"en"		"You may not have access to this pack or does not exist."
+		"pt"		"Você não tem acesso a este pacote ou ele não existe."
+		"es"		"No tienes acceso a este paquete o él no existe."
 	}
 	"Boss Whitelist"
 	{
 		"#format"	"{1:s}"
 		"en"		"Whitelist {1}"
+		"pt"		"Permitir {1}"
+		"es"		"Permitir {1}"
 	}
 	"Boss Blacklist"
 	{
 		"#format"	"{1:s}"
 		"en"		"Blacklist {1}"
+		"pt"		"Bloquear {1}"
+		"es"		"Bloquear {1}"
 	}
 	"Boss Party"
 	{
 		"#format"	"{1:s}"
 		"en"		"Create Team for {1}"
+		"pt"		"Criar grupo para {1}"
+		"es"		"Crear grupo para {1}"
 	}
 	"Boss Party Menu"
 	{
 		"#format"	"{1:s}"
 		"en"		"FF2 Boss Party\n {1}\n "
+		"pt"		"Grupo de Boss do FF2\n {1}\n "
+		"es"		"Grupo de Boss de FF2\n {1}\n "
 	}
 	"Boss Party Invited"
 	{
 		"#format"	"{1:N},{2:s}"
 		"en"		"{1} invited you to join their party to play as {2}\n "
+		"pt"		"{1} convidou você para entrar no grupo e jogar como {2}\n "
+		"es"		"{1} te invitó a su grupo para jugar como {2}\n "
 	}
 	"Boss Party Accept"
 	{
 		"en"		"Accept"
+		"pt"		"Aceitar"
+		"es"		"Aceptar"
 	}
 	"Boss Party Decline"
 	{
 		"en"		"Decline"
+		"pt"		"Recusar"
+		"es"		"Rechazar"
 	}
 	"Boss Party Block"
 	{
 		"en"		"Block (Use the TF2 mute menu)"
+		"pt"		"Bloquear (use o menu de mute do TF2)"
+		"es"		"Bloquear (usa el menú de silenciar de TF2)"
 	}
 	"Boss Party Leave"
 	{
 		"en"		"Leave Party"
+		"pt"		"Sair do Grupo"
+		"es"		"Salir del Grupo"
 	}
 	"Boss Party Blank"
 	{
 		"#format"	"{1:s}"
 		"en"		"{1}: ???"
+		"pt"		"{1}: ???"
+		"es"		"{1}: ???"
 	}
 	"Boss Party Member"
 	{
 		"#format"	"{1:s},{2:N}"
 		"en"		"{1}: {2}"
+		"pt"		"{1}: {2}"
+		"es"		"{1}: {2}"
 	}
 	"Boss Party Invite"
 	{
 		"#format"	"{1:s}"
 		"en"		"{1}: ??? (Invite)"
+		"pt"		"{1}: ??? (Convidar)"
+		"es"		"{1}: ??? (Invitar)"
 	}
 	"Boss Party Kick"
 	{
 		"#format"	"{1:s},{2:N}"
 		"en"		"{1}: {2} (Kick)"
+		"pt"		"{1}: {2} (Expulsar)"
+		"es"		"{1}: {2} (Expulsar)"
 	}
 	"Boss Party Pending"
 	{
 		"#format"	"{1:s},{2:N}"
 		"en"		"{1}: {2} (Pending)"
+		"pt"		"{1}: {2} (Pendente)"
+		"es"		"{1}: {2} (Pendiente)"
 	}
 	"Party You Kicked"
 	{
 		"#format"	"{1:s}"
 		"en"		"{red}You were kicked from the party as {olive}{1}{red}."
+		"pt"		"{red}Você foi expulso do grupo, onde jogaria como {olive}{1}{red}."
+		"es"		"{red}Te expulsaron del grupo en el que ibas a jugar como {olive}{1}{red}."
 	}
 	"Party You Left"
 	{
 		"#format"	"{1:s}"
 		"en"		"You have left the party as {olive}{1}{default}."
+		"pt"		"Você saiu do grupo, onde jogaria como {olive}{1}{default}."
+		"es"		"Saliste del grupo en el que ibas a jugar como {olive}{1}{default}."
 	}
 	"Party Member Invited"
 	{
 		"#format"	"{1:N},{2:s}"
 		"en"		"{olive}{1} {red}invited you to their party to play as {olive}{2}{red}. Use {olive}/ff2boss {red}to accept the invite."
+		"pt"		"{olive}{1} {red}convidou você para o grupo para jogar como {olive}{2}{red}. Use {olive}/ff2boss {red}para aceitar o convite."
+		"es"		"{olive}{1} {red}te invitó a su grupo para jugar como {olive}{2}{red}. Usa {olive}/ff2boss {red}para aceptar la invitación."
 	}
 	"Party Member Joined"
 	{
 		"#format"	"{1:N},{2:s}"
 		"en"		"{olive}{1} {red}joined the party as {olive}{2}{red}."
+		"pt"		"{olive}{1} {red}entrou no grupo como {olive}{2}{red}."
+		"es"		"{olive}{1} {red}se unió al grupo como {olive}{2}{red}."
 	}
 	"Party Member Kicked"
 	{
 		"#format"	"{1:N},{2:s}"
 		"en"		"{olive}{1} {red}was kicked from party as {olive}{2}{red}."
+		"pt"		"{olive}{1} {red}foi expulso do grupo, onde jogaria como {olive}{2}{red}."
+		"es"		"{olive}{1} {red}fue expulsado del grupo, donde iba a jugar como {olive}{2}{red}."
 	}
 	"Party Member Left"
 	{
 		"#format"	"{1:N},{2:s}"
 		"en"		"{olive}{1} {red}left the party as {olive}{2}{red}."
+		"pt"		"{olive}{1} {red}saiu do grupo, onde jogaria como {olive}{2}{red}."
+		"es"		"{olive}{1} {red}salió del grupo, donde iba a jugar como {olive}{2}{red}."
 	}
 	"Party Leader Left"
 	{
 		"#format"	"{1:N},{2:s},{3:N}"
 		"en"		"{olive}{1} {red}left the party as {olive}{2}{red}. {olive}{2} {red}now controls the party."
+		"pt"		"{olive}{1} {red}saiu do grupo, onde jogaria como {olive}{2}{red}. Agora {olive}{3} {red}é o líder do grupo."
+		"es"		"{olive}{1} {red}salió del grupo, donde iba a jugar como {olive}{2}{red}. Ahora {olive}{3} {red}lidera el grupo."
 	}
 	"Legacy Boss Menu Command"
 	{
 		"en"		"This command will be removed in the near future, use /ff2boss instead."
+		"pt"		"Este comando será removido em breve. Use /ff2boss no lugar."
+		"es"		"Este comando se eliminará pronto. Usa /ff2boss en su lugar."
 	}
 	"Boss Whitelisted"
 	{
 		"#format"	"{1:s}"
 		"en"		"Whitelisted {1}"
+		"pt"		"{1} permitido"
+		"es"		"{1} permitido"
 	}
 	"Boss Blacklisted"
 	{
 		"#format"	"{1:s}"
 		"en"		"Blacklisted {1}"
+		"pt"		"{1} bloqueado"
+		"es"		"{1} bloqueado"
 	}
 	"Boss Blacklist Full"
 	{
 		"#format"	"{1:d}"
 		"en"		"Blacklist is full with {1} bosses."
+		"pt"		"Sua lista de bloqueados está cheia ({1} bosses)."
+		"es"		"Tu lista de bloqueados está llena ({1} jefes)."
 	}
 	"View Creators"
 	{
 		"en"		"View Creators"
+		"pt"		"Ver criadores"
+		"es"		"Ver creadores"
 	}
 	"Created By"
 	{
 		"en"		"Created By"
+		"pt"		"Criado por"
+		"es"		"Creado por"
 	}
 	
 	"Now Playing"
 	{
 		"#format"	"{1:s},{2:s}"
 		"en"		"Now Playing: {blue}{1}{default} - {orange}{2}{default}"
+		"pt"		"Tocando agora: {blue}{1}{default} - {orange}{2}{default}"
+		"es"		"Reproduciendo: {blue}{1}{default} - {orange}{2}{default}"
 	}
 	"Unknown Song"
 	{
 		"en"		"Unknown Song"
+		"pt"		"Música desconhecida"
+		"es"		"Canción desconocida"
 	}
 	"Unknown Artist"
 	{
 		"en"		"Unknown Artist"
+		"pt"		"Artista desconhecido"
+		"es"		"Artista desconocido"
 	}
 	"Music Disabled"
 	{
 		"en"		"Disabled boss music."
+		"pt"		"Música dos bosses desativada."
+		"es"		"Música de bosses desactivada."
 	}
 	"Music Unknown Arg"
 	{
 		"#format"	"{1:s}"
 		"en"		"Unknown argument '{1}'\nArguments Available: 'on', 'off', 'next', 'shuffle', 'list', '#<song id>'"
+		"pt"		"Argumento desconhecido '{1}'\nArgumentos disponíveis: 'on', 'off', 'next', 'shuffle', 'list', '#<id da música>'"
+		"es"		"Argumento desconocido '{1}'\nArgumentos disponibles: 'on', 'off', 'next', 'shuffle', 'list', '#<id de canción>'"
 	}
 	"Music Menu"
 	{
 		"en"		"FF2 Music Settings\n "
+		"pt"		"Configurações de Música do FF2\n "
+		"es"		"Ajustes de Música de FF2\n "
 	}
 	"Music Boss Pack"
 	{
 		"#format"	"{1:s}"
 		"en"		"Playlist: {1}\n "
+		"pt"		"Playlist: {1}\n "
+		"es"		"Playlist: {1}\n "
 	}
 	"Music Enable"
 	{
 		"en"		"Enable Boss Music"
+		"pt"		"Ativar Música dos Bosses"
+		"es"		"Activar Música de Bosses"
 	}
 	"Music Disable"
 	{
 		"en"		"Disable Boss Music"
+		"pt"		"Desativar Música dos Bosses"
+		"es"		"Desactivar Música de Bosses"
 	}
 	"Music Random"
 	{
 		"en"		"Randomize Boss Music"
+		"pt"		"Música Aleatória dos Bosses"
+		"es"		"Música de Bosses Aleatoria"
 	}
 	"Music Skip"
 	{
 		"en"		"Play Next Song"
+		"pt"		"Tocar Próxima Música"
+		"es"		"Siguiente Canción"
 	}
 	"Music Shuffle"
 	{
 		"en"		"Play Random Song"
+		"pt"		"Tocar Música Aleatória"
+		"es"		"Canción Aleatoria"
 	}
 	"Music List"
 	{
 		"en"		"View Playlist"
+		"pt"		"Ver Playlist"
+		"es"		"Ver Playlist"
 	}
 	"Music Downloading"
 	{
 		"en"		"Downloading"
+		"pt"		"Baixando"
+		"es"		"Descargando"
 	}
 	
 	"Difficulty Menu"
 	{
 		"en"		"FF2 Boss Modifiers\n "
+		"pt"		"Modificadores de boss do FF2\n "
+		"es"		"Modificadores de jefe de FF2\n "
 	}
 	"Disable Special Rounds"
 	{
 		"en"		"Disable Random Modifiers"
+		"pt"		"Desativar Modificadores Aleatórios"
+		"es"		"Desactivar Modificadores Aleatorios"
 	}
 	"Enable Special Rounds"
 	{
 		"en"		"Enable Random Modifiers"
+		"pt"		"Ativar Modificadores Aleatórios"
+		"es"		"Activar Modificadores Aleatorios"
 	}
 	"Disabled Special Rounds"
 	{
 		"en"		"Random modifiers are now disabled."
+		"pt"		"Modificadores aleatórios desativados."
+		"es"		"Modificadores aleatorios desactivados."
 	}
 	"Enabled Special Rounds"
 	{
 		"en"		"Random modifiers are now enabled."
+		"pt"		"Modificadores aleatórios ativados."
+		"es"		"Modificadores aleatorios activados."
 	}
 	"Unknown Difficulty"
 	{
 		"en"		"This difficulty does not exist."
+		"pt"		"Essa dificuldade não existe."
+		"es"		"Esa dificultad no existe."
 	}
 
 	"Current Rank"
 	{
 		"#format"	"{1:d}"
 		"en"		"Current Rank: {1}"
+		"pt"		"Ranque atual: {1}"
+		"es"		"Rango actual: {1}"
 	}
 	"Boss Rank"
 	{
 		"#format"	"{1:s},{2:d}"
 		"en"		"{1} Rank: {2}"
+		"pt"		"Ranque de {1}: {2}"
+		"es"		"Rango de {1}: {2}"
 	}
 	"As Rank"
 	{
 		"#format"	"{1:d}"
 		"en"		"Rank {1}"
+		"pt"		"Ranque {1}"
+		"es"		"Rango {1}"
 	}
 	"Rank Debuff"
 	{
 		"#format"	"{1:d}"
 		"en"		"({1}％ HP)"
+		"pt"		"({1}％ HP)"
+		"es"		"({1}％ HP)"
 	}
 	"Boss Rank Increased"
 	{
 		"#format"	"{1:s},{2:d}"
 		"en"		"{teamcolor}{1} {default}rank increased to {olive}{2}{default}!"
+		"pt"		"O Ranque de {teamcolor}{1} {default}subiu para {olive}{2}{default}!"
+		"es"		"¡El rango de {teamcolor}{1} {default}subió a {olive}{2}{default}!"
 	}
 	"Boss Rank Decreased"
 	{
 		"#format"	"{1:s},{2:d}"
 		"en"		"{teamcolor}{1} {default}rank decreased to {olive}{2}{default}!"
+		"pt"		"O Ranque de {teamcolor}{1} {default}caiu para {olive}{2}{default}!"
+		"es"		"¡El rango de {teamcolor}{1} {default}bajó a {olive}{2}{default}!"
 	}
 	"Boss Rank Decreased Score"
 	{
 		"#format"	"{1:s},{2:d},{3:d},{4:d}"
 		"en"		"{teamcolor}{1} {default}rank decreased to {olive}{2}{default}! ({3} of {4} kills)"
+		"pt"		"O Ranque de {teamcolor}{1} {default}caiu para {olive}{2}{default}! ({3} de {4} abates)"
+		"es"		"¡El rango de {teamcolor}{1} {default}bajó a {olive}{2}{default}! ({3} de {4} bajas)"
 	}
 	"Boss Rank Saved Score"
 	{
 		"#format"	"{1:s},{2:d},{3:d},{4:d}"
 		"en"		"{teamcolor}{1} {default}rank kept at {olive}{2}{default}! ({3} of {4} kills)"
+		"pt"		"O Ranque de {teamcolor}{1} {default}se manteve em {olive}{2}{default}! ({3} de {4} abates)"
+		"es"		"¡El rango de {teamcolor}{1} {default}se mantiene en {olive}{2}{default}! ({3} de {4} bajas)"
 	}
 	
 	"Boss Solo Rage"
 	{
 		"#format"	"{1:s}"
 		"en"		"{teamcolor}{1}{default} used solo rage!"
+		"pt"		"{teamcolor}{1}{default} usou a RAGE solo!"
+		"es"		"¡{teamcolor}{1}{default} usó la RAGE en solitario!"
 	}
 	"Boss Solo Rage Success"
 	{
 		"en"		"{blue}It's super effective!"
+		"pt"		"{blue}É super efetivo!"
+		"es"		"{blue}¡Es supereficaz!"
 	}
 	"Boss Solo Rage Failure"
 	{
 		"en"		"{red}It's not very effective..."
+		"pt"		"{red}Não é muito efetivo..."
+		"es"		"{red}No es muy eficaz..."
 	}
 	
 	"Rage Needs Summon"
 	{
 		"en"		"Needs Summonable Player"
+		"pt"		"Precisa de um Jogador para Invocar"
+		"es"		"Requiere un Jugador para Invocar"
 	}
 	"Rage Needs Partner"
 	{
 		"en"		"Needs Ally Boss"
+		"pt"		"Precisa de um Boss Aliado"
+		"es"		"Requiere un Boss Aliado"
 	}
 	"Rage Needs One Life"
 	{
 		"en"		"Last Life"
+		"pt"		"Última Vida"
+		"es"		"Última Vida"
 	}
 	"Rage Needs Ground"
 	{
 		"en"		"Ground"
+		"pt"		"No chão"
+		"es"		"En el suelo"
 	}
 	"Boss HP"
 	{
 		"#format"	"{1:d},{2:d}"
 		"en"		"{1} / {2} HP"
+		"pt"		"{1} / {2} HP"
+		"es"		"{1} / {2} HP"
 	}
 	"Boss Lives"
 	{
 		"#format"	"{1:d},{2:d}"
 		"en"		"{1} / {2} Lives"
+		"pt"		"{1} / {2} vidas"
+		"es"		"{1} / {2} vidas"
 	}
 	"Ability Delay"
 	{
 		"#format"	"{1:.1f}"
 		"en"		"{1}s"
+		"pt"		"{1}s"
+		"es"		"{1}s"
 	}
 	"Boss Rage"
 	{
 		"#format"	"{1:d}"
 		"en"		"{1}$ RAGE"
+		"pt"		"{1}$ RAGE"
+		"es"		"{1}$ RAGE"
 	}
 	"Boss Wall Jump"
 	{
 		"en"		"Wall Jumps - Jump while nearby a solid wall"
+		"pt"		"Pulo na parede - Pule quando estiver perto de uma parede sólida"
+		"es"		"Salto en pared - Salta cerca de una pared sólida"
 	}
 	"Boss Weapon Pickups"
 	{
 		"en"		"Weapon Pickups - Pickup non-melee weapons to use them in combat"
+		"pt"		"Pegar armas - Pegue armas que não sejam corpo a corpo para usá-las em combate"
+		"es"		"Recoger armas - Recoge armas que no sean cuerpo a cuerpo para usarlas en combate"
 	}
 	"Boss AMS Description"
 	{
 		"en"		"AMS - Press inspect key to see ability's description"
+		"pt"		"AMS - Aperte a tecla de inspecionar para ver a descrição da habilidade"
+		"es"		"AMS - Presiona la tecla de inspeccionar para ver la descripción de la habilidad"
 	}
 	"Button E"
 	{
 		"en"		"Call for Medic"
+		"pt"		"Chame Medic"
+		"es"		"Llama a Medic"
 	}
 	"Button 11"
 	{
 		"en"		"Secondary Attack"
+		"pt"		"Ataque secundário"
+		"es"		"Ataque secundario"
 	}
 	"Button 13"
 	{
 		"en"		"Reload"
+		"pt"		"Recarregar"
+		"es"		"Recargar"
 	}
 	"Button 25"
 	{
 		"en"		"Special Attack"
+		"pt"		"Ataque especial"
+		"es"		"Ataque especial"
 	}
 	"Short E"
 	{
 		"en"		"E"
+		"pt"		"E"
+		"es"		"E"
 	}
 	"Short 11"
 	{
 		"en"		"M2"
+		"pt"		"M2"
+		"es"		"M2"
 	}
 	"Short 13"
 	{
 		"en"		"R"
+		"pt"		"R"
+		"es"		"R"
 	}
 	"Short 25"
 	{
 		"en"		"M3"
+		"pt"		"M3"
+		"es"		"M3"
 	}
 	"Boss Demo Charge 11"
 	{
 		"en"		"Demo Charge - Secondary Attack"
+		"pt"		"Investida - Ataque secundário"
+		"es"		"Carga de Demo - Ataque secundario"
 	}
 	"Boss Demo Charge 13"
 	{
 		"en"		"Demo Charge - Reload"
+		"pt"		"Investida - Recarregar"
+		"es"		"Carga de Demo - Recargar"
 	}
 	"Boss Demo Charge 25"
 	{
 		"en"		"Demo Charge - Special Attack"
+		"pt"		"Investida - Ataque especial"
+		"es"		"Carga de Demo - Ataque especial"
 	}
 	"Gray Mann Bomb Spawned"
 	{
 		"en"		"A bomb has spawned!"
+		"pt"		"Uma bomba apareceu!"
+		"es"		"¡Apareció una bomba!"
 	}
 	"Gray Mann Bomb Hint"
 	{
 		"en"		"Capture the control point with the bomb!"
+		"pt"		"Capture o ponto de controle com a bomba!"
+		"es"		"¡Captura el punto de control con la bomba!"
 	}
 	"Gray Mann Engineer Bot Spawned"
 	{
 		"en"		"An Engineer has spawned in!"
+		"pt"		"Um Engineer apareceu!"
+		"es"		"¡Apareció un Engineer!"
 	}
 	"Gray Mann Spy Bots Spawned"
 	{
 		"en"		"Spies has spawned in!"
+		"pt"		"Spies apareceram!"
+		"es"		"¡Aparecieron Spies!"
 	}
 	"Gray Mann Sentry Buster Spawned"
 	{
 		"en"		"Sentry Busters has spawned in!"
+		"pt"		"Sentry Busters apareceram!"
+		"es"		"¡Aparecieron Sentry Busters!"
 	}
 	"Gray Mann Refund"
 	{
 		"#format"	"{1:d}"
 		"en"		"Refunded {1} resources for killing an ally"
+		"pt"		"{1} recursos reembolsados por matar um aliado"
+		"es"		"Se reembolsaron {1} recursos por matar a un aliado"
 	}
 	"Danmaku Waves"
 	{
 		"#format"	"{1:d},{2:d}"
 		"en"		"Wave: {1} / {2}"
+		"pt"		"Onda: {1} / {2}"
+		"es"		"Oleada: {1} / {2}"
 	}
 	"Danmaku Revives"
 	{
 		"#format"	"{1:d}"
 		"en"		"Lives: {1}"
+		"pt"		"Vidas: {1}"
+		"es"		"Vidas: {1}"
 	}
 	"Danmaku Player Revives"
 	{
 		"#format"	"{1:d}"
 		"en"		"Your Revives Remaining: {1}"
+		"pt"		"Ressureições restantes: {1}"
+		"es"		"Resurrecciones restantes: {1}"
 	}
 	"Danmaku Team Revives"
 	{
 		"#format"	"{1:d}"
 		"en"		"Team Revives Remaining: {1}"
+		"pt"		"Ressureições restantes do time: {1}"
+		"es"		"Resurrecciones restantes del equipo: {1}"
 	}
 	"Danmaku Difficulty Set"
 	{
 		"#format"	"{1:s},{2:s}"
 		"en"		"{teamcolor}{1} {default}difficulty is {olive}{2}{default}!"
+		"pt"		"A dificuldade de {teamcolor}{1} {default}é {olive}{2}{default}!"
+		"es"		"¡La dificultad de {teamcolor}{1} {default}es {olive}{2}{default}!"
 	}
 	"Danmaku Difficulty Increased"
 	{
 		"#format"	"{1:s},{2:s}"
 		"en"		"{teamcolor}{1} {default}difficulty increased to {olive}{2}{default}!"
+		"pt"		"A dificuldade de {teamcolor}{1} {default}subiu para {olive}{2}{default}!"
+		"es"		"¡La dificultad de {teamcolor}{1} {default}subió a {olive}{2}{default}!"
 	}
 	"Danmaku Difficulty Decreased"
 	{
 		"#format"	"{1:s},{2:s}"
 		"en"		"{teamcolor}{1} {default}difficulty decreased to {olive}{2}{default}!"
+		"pt"		"A dificuldade de {teamcolor}{1} {default}caiu para {olive}{2}{default}!"
+		"es"		"¡La dificultad de {teamcolor}{1} {default}bajó a {olive}{2}{default}!"
 	}
 	"Danmaku Rank Increased"
 	{
 		"#format"	"{1:s},{2:s}"
 		"en"		"{teamcolor}{1} {default}rank increased to {olive}{2}{default}!"
+		"pt"		"O ranque de {teamcolor}{1} {default}subiu para {olive}{2}{default}!"
+		"es"		"¡El rango de {teamcolor}{1} {default}subió a {olive}{2}{default}!"
 	}
 	"Danmaku Rank Increased Map"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
 		"en"		"{teamcolor}{1} {default}rank on {olive}{2} {default}increased to {olive}{3}{default}!"
+		"pt"		"O ranque de {teamcolor}{1} {default}em {olive}{2} {default}subiu para {olive}{3}{default}!"
+		"es"		"¡El rango de {teamcolor}{1} {default}en {olive}{2} {default}subió a {olive}{3}{default}!"
 	}
 	"Danmaku Rank Decreased"
 	{
 		"#format"	"{1:s},{2:s}"
 		"en"		"{teamcolor}{1} {default}rank decreased to {olive}{2}{default}!"
+		"pt"		"O ranque de {teamcolor}{1} {default}caiu para {olive}{2}{default}!"
+		"es"		"¡El rango de {teamcolor}{1} {default}bajó a {olive}{2}{default}!"
 	}
 	"Danmaku Rank Decreased Map"
 	{
 		"#format"	"{1:s},{2:s},{3:s}"
 		"en"		"{teamcolor}{1} {default}rank on {olive}{2} {default}decreased to {olive}{3}{default}!"
+		"pt"		"O ranque de {teamcolor}{1} {default}em {olive}{2} {default}caiu para {olive}{3}{default}!"
+		"es"		"¡El rango de {teamcolor}{1} {default}en {olive}{2} {default}bajó a {olive}{3}{default}!"
 	}
 	"Danmaku Rank Decreased Score"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
 		"en"		"{teamcolor}{1} {default}rank decreased to {olive}{2}{default}! ({olive}{3}%% {default}of {olive}{4}%% {default}health left)"
+		"pt"		"O ranque de {teamcolor}{1} {default}caiu para {olive}{2}{default}! ({olive}{3}%% {default}de {olive}{4}%% {default}de vida restante)"
+		"es"		"¡El rango de {teamcolor}{1} {default}bajó a {olive}{2}{default}! ({olive}{3}%% {default}de {olive}{4}%% {default}de vida restante)"
 	}
 	"Danmaku Rank Decreased Score Map"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:d},{5:d}"
 		"en"		"{teamcolor}{1} {default}rank on {olive}{2} {default}decreased to {olive}{3}{default}! ({olive}{4}%% {default}of {olive}{5}%% {default}health left)"
+		"pt"		"O ranque de {teamcolor}{1} {default}em {olive}{2} {default}caiu para {olive}{3}{default}! ({olive}{4}%% {default}de {olive}{5}%% {default}de vida restante)"
+		"es"		"¡El rango de {teamcolor}{1} {default}en {olive}{2} {default}bajó a {olive}{3}{default}! ({olive}{4}%% {default}de {olive}{5}%% {default}de vida restante)"
 	}
 	"Danmaku Rank Saved Score"
 	{
 		"#format"	"{1:s},{2:s},{3:d},{4:d}"
 		"en"		"{teamcolor}{1} {default}rank kept at {olive}{2}{default}! ({olive}{3}%% {default}of {olive}{4}%% {default}health left)"
+		"pt"		"O ranque de {teamcolor}{1} {default}se manteve em {olive}{2}{default}! ({olive}{3}%% {default}de {olive}{4}%% {default}de vida restante)"
+		"es"		"¡El rango de {teamcolor}{1} {default}se mantiene en {olive}{2}{default}! ({olive}{3}%% {default}de {olive}{4}%% {default}de vida restante)"
 	}
 	"Danmaku Rank Saved Score Map"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:d},{5:d}"
 		"en"		"{teamcolor}{1} {default}rank on {olive}{2} {default}kept at {olive}{3}{default}! ({olive}{4}%% {default}of {olive}{5}%% {default}health left)"
+		"pt"		"O ranque de {teamcolor}{1} {default}em {olive}{2} {default}se manteve em {olive}{3}{default}! ({olive}{4}%% {default}de {olive}{5}%% {default}de vida restante)"
+		"es"		"¡El rango de {teamcolor}{1} {default}en {olive}{2} {default}se mantiene en {olive}{3}{default}! ({olive}{4}%% {default}de {olive}{5}%% {default}de vida restante)"
 	}
 	"Danmaku Teleport Ready"
 	{
 		"#format"	"{1:d}"
 		"en"		"Quick Escape is ready. {1} charges."
+		"pt"		"Fuga Rápida pronta. {1} cargas."
+		"es"		"Escape Rápido listo. {1} cargas."
 	}
 	"Danmaku Teleport Not Ready"
 	{
 		"#format"	"{1:d}"
 		"en"		"Quick Escape is not ready. {1} charges."
+		"pt"		"Fuga Rápida em recarga. {1} cargas."
+		"es"		"Escape Rápido en recarga. {1} cargas."
 	}
 	"Danmaku Teleport Stuck"
 	{
 		"en"		"Quick Escape location is invalid."
+		"pt"		"Local inválido para a Fuga Rápida."
+		"es"		"La ubicación del Escape Rápido no es válida."
 	}
 	
 	"Weapon Menu"
 	{
 		"en"		"FF2 Weapon Changes\n "
+		"pt"		"Mudanças nas Armas do FF2\n "
+		"es"		"Cambios de Armas de FF2\n "
 	}
 	"Weapon Menu Variant"
 	{
 		"#format"	"{1:s}"
 		"en"		"FF2 Weapon Changes\nVariant: {1} "
+		"pt"		"Mudanças nas armas do FF2\nVariante: {1} "
+		"es"		"Cambios de armas de FF2\nVariante: {1} "
 	}
 	"Disable Weapon Changes"
 	{
 		"en"		"Disable Pop-Up Menu"
+		"pt"		"Desativar Menu Pop-Up"
+		"es"		"Desactivar el Menú Emergente"
 	}
 	"Enable Weapon Changes"
 	{
 		"en"		"Enable Pop-Up Menu"
+		"pt"		"Ativar Menu Pop-Up"
+		"es"		"Activar Menú Emergente"
 	}
 	"Weapon Stripped"
 	{
 		"en"		"Stripped Existing Attributes"
+		"pt"		"Atributos Originais removidos"
+		"es"		"Atributos Originales eliminados"
 	}
 	"Primary"
 	{
 		"en"		"Primary"
+		"pt"		"Primária"
+		"es"		"Principal"
 	}
 	"Secondary"
 	{
 		"en"		"Secondary"
+		"pt"		"Secundária"
+		"es"		"Secundaria"
 	}
 	"Melee"
 	{
 		"en"		"Melee"
+		"pt"		"Corpo a corpo"
+		"es"		"Cuerpo a cuerpo"
 	}
 	"PDA"
 	{
 		"en"		"PDA"
+		"pt"		"PDA"
+		"es"		"PDA"
 	}
 	"Utility"
 	{
 		"en"		"Utility"
+		"pt"		"Utilitário"
+		"es"		"Utilidad"
 	}
 	"Building"
 	{
 		"en"		"Building"
+		"pt"		"Construção"
+		"es"		"Construcción"
 	}
 	"Action"
 	{
 		"en"		"Action"
+		"pt"		"Ação"
+		"es"		"Acción"
 	}
 	"custom DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"{4}"
+		"pt"		"{4}"
+		"es"		"{4}"
 	}
 	"damage vs bosses"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"+{1}%% damage vs bosses"
+		"pt"		"+{1}%% de dano contra bosses"
+		"es"		"+{1}%% de daño contra bosses"
 	}
 	"primary damage vs bosses"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"+{1}%% primary weapon damage vs bosses"
+		"pt"		"+{1}%% de dano com a arma primária contra bosses"
+		"es"		"+{1}%% de daño con el arma principal contra bosses"
 	}
 	"secondary damage vs bosses"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"+{1}%% secondary weapon damage vs bosses"
+		"pt"		"+{1}%% de dano com a arma secundária contra bosses"
+		"es"		"+{1}%% de daño con el arma secundaria contra bosses"
 	}
 	"melee damage vs bosses"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"+{1}%% melee weapon damage vs bosses"
+		"pt"		"+{1}%% de dano corpo a corpo contra bosses"
+		"es"		"+{1}%% de daño cuerpo a cuerpo contra bosses"
 	}
 	"mid-air damage vs bosses"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"+{1}%% damage vs bosses while blast jumping"
+		"pt"		"+{1}%% de dano contra bosses durante um blast jump"
+		"es"		"+{1}%% de daño contra bosses durante un salto explosivo"
 	}
 	"mod crit type glow"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"100%% critical hit"
+		"pt"		"100%% de acerto crítico"
+		"es"		"100%% de golpes críticos"
 	}
 	"mod crit type on bosses"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"100%% critical hit vs bosses"
+		"pt"		"100%% de acerto crítico contra bosses"
+		"es"		"100%% de golpes críticos contra bosses"
 	}
 	"charge outlines bosses"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Damage outlines bosses based on charge time"
+		"pt"		"O dano revela o contorno dos bosses de acordo com o tempo de carga"
+		"es"		"El daño resalta el contorno de los bosses según el tiempo de carga"
 	}
 	"primary ammo from damage"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Gains ammo for every {4} damage dealt to a boss"
+		"pt"		"Ganha munição a cada {4} de dano causado a um boss"
+		"es"		"Obtiene munición por cada {4} de daño infligido a un boss"
 	}
 	"secondary ammo from damage"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Gains ammo for every {4} damage dealt to a boss"
+		"pt"		"Ganha munição a cada {4} de dano causado a um boss"
+		"es"		"Obtiene munición por cada {4} de daño infligido a un boss"
 	}
 	"multi boss rage"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
-		"en"		"Decreases rage gained by bosses by {2}%%"
+		"en"		"Decreases RAGE gained by bosses by {2}%%"
+		"pt"		"Reduz em {2}%% a RAGE ganha pelos bosses"
+		"es"		"Reduce un {2}%% la RAGE que obtienen los bosses"
 	}
 	"backstab damage percent"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Backstabs deal {2}%% of a boss's max health"
+		"pt"		"Backstabs causam {2}%% da vida máxima do boss"
+		"es"		"Los Backstabs infligen {2}%% de la vida máxima del boss"
 	}
 	"mod airblast stale"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Successive airblasts on a boss increases airblast cooldown"
+		"pt"		"Airblasts seguidos em um boss aumentam o tempo de recarga do airblast"
+		"es"		"Las airblasts seguidas sobre un boss aumentan el tiempo de recarga de la ráfaga"
 	}
 	"mod airblast rage"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Airblasting a boss gives {4}%% RAGE"
+		"pt"		"Dar airblast em um boss concede {4}%% de RAGE"
+		"es"		"Empujar a un boss con una airblast otorga un {4}%% de RAGE"
 	}
 	"mod fire rate hit stale"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Successive hits on a boss decreases fire rate by {3}%%"
+		"pt"		"Acertos seguidos em um boss reduzem a cadência de tiro em {3}%%"
+		"es"		"Los impactos seguidos sobre un boss reducen la cadencia de disparo un {3}%%"
 	}
 	"mod reload time hit stale"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Successive hits on a boss increases reload time by {3}%%"
+		"pt"		"Acertos seguidos em um boss aumentam o tempo para recarregar em {3}%%"
+		"es"		"Los impactos seguidos sobre un boss aumentan el tiempo de recarga un {3}%%"
 	}
 	"mod recharge time hit stale"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Successive hits on a boss increases recharge time by {3}%%"
+		"pt"		"Acertos seguidos em um boss aumentam o tempo de recarga em {3}%%"
+		"es"		"Los impactos seguidos sobre un boss aumentan el tiempo de regeneración un {3}%%"
 	}
 	"mod stun boss on hit"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Stuns boss for {4} seconds"
+		"pt"		"Atordoa o boss por {4} segundos"
+		"es"		"Aturde al boss durante {4} segundos"
 	}
 	"mod rage loss on hit"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Drain {4}%% RAGE from a boss on hit"
+		"pt"		"Drena {4}%% de RAGE do boss ao acertar"
+		"es"		"Drena un {4}%% de RAGE del boss al impactar"
 	}
 	"jarate is rage loss"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Jarate effect instead drains {4}%% RAGE from a boss"
+		"pt"		"Em vez do efeito normal, o Jarate drena {4}%% de RAGE do boss"
+		"es"		"En lugar de su efecto normal, el Fraskungfú drena un {4}%% de RAGE del boss"
 	}
 	"melee sickle climb"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Climb walls by hitting them but consumes {4} health"
+		"pt"		"Escala paredes ao golpeá-las, mas consome {4} de vida"
+		"es"		"Escala paredes golpeándolas, pero consume {4} de vida"
 	}
 	"danmaku bounce"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Projectile reflects off walls {4} times"
+		"pt"		"O projétil ricocheteia nas paredes {4} vezes"
+		"es"		"El proyectil rebota en las paredes {4} veces"
 	}
 	"danmaku gravity"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Projectiles are affected by gravity"
+		"pt"		"Os projéteis são afetados pela gravidade"
+		"es"		"Los proyectiles se ven afectados por la gravedad"
 	}
 	"milk limit DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Milk effect only lasts {4} seconds when applied to a boss"
+		"pt"		"O efeito do Mad Milk dura apenas {4} segundos em bosses"
+		"es"		"El efecto de la Leche Loca solo dura {4} segundos en los jefes"
 	}
 	"hit stale DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Successive hits on a boss increases reload time"
+		"pt"		"Acertos seguidos em um boss aumentam o tempo para recarregar"
+		"es"		"Los impactos seguidos sobre un jefe aumentan el tiempo de recarga"
 	}
 	"sentry death DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"On Death: Sentry explodes spectacularly"
+		"pt"		"Ao morrer: a Sentry explode de forma espetacular"
+		"es"		"Al morir: el centinela explota de forma espectacular"
 	}
 	"jarate limit DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Jarate effect only boosts the next {4} damage dealt to a boss"
+		"pt"		"O efeito do Jarate só amplifica os próximos {4} de dano causados a um boss"
+		"es"		"El efecto del Fraskungfú solo potencia los siguientes {4} de daño infligidos a un jefe"
 	}
 	"boost limit DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Successive hits on a boss decreases boost over time"
+		"pt"		"Acertos seguidos em um boss reduzem o boost ganho com o tempo"
+		"es"		"Los impactos seguidos sobre un jefe reducen la potenciación con el tiempo"
 	}
 	"teleport no spawn DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Unable to teleport to spawn"
+		"pt"		"Não é possível se teleportar para o spawn"
+		"es"		"No permite teletransportarse a la zona de reaparición"
 	}
 	"vaccinator DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Resistances effect boss melee hits"
+		"pt"		"As resistências também valem contra golpes corpo a corpo do boss"
+		"es"		"Las resistencias también se aplican a los golpes cuerpo a cuerpo del jefe"
 	}
 	"cloak on hit DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Disables cloaking for {4} seconds when backstabbing a boss"
+		"pt"		"Desativa a invisibilidade por {4} segundos ao dar backstab em um boss"
+		"es"		"Desactiva la invisibilidad durante {4} segundos al apuñalar por la espalda a un jefe"
 	}
 	"cloak and dagger no DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Cloak Type: Normal."
+		"pt"		"Tipo de invisibilidade: Normal."
+		"es"		"Tipo de invisibilidad: Normal."
 	}
 	"laugh is slow DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Slows targets by 50%% on hit instead of laughing"
+		"pt"		"Deixa os alvos 50%% mais lentos ao acertar, em vez de fazê-los rir"
+		"es"		"Ralentiza a las víctimas en un 50%% al golpearlas, en lugar de reírse."
 	}
 	"caber boss crit DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"100%% critical hit vs bosses on detonation"
+		"pt"		"100%% de acerto crítico contra bosses ao detonar"
+		"es"		"100%% de golpes críticos contra bosses al detonar"
 	}
 	"start with uber DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Start the round with full organ count"
+		"pt"		"Começa a rodada com o contador de órgãos cheio"
+		"es"		"Empieza la ronda con el contador de órganos al máximo"
 	}
 	"mark limit DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Mark-for-Death effect only boosts the next {4} damage dealt to a boss"
+		"pt"		"O efeito de Marcado para Morrer só amplifica os próximos {4} de dano causados a um boss"
+		"es"		"El efecto de Marcado para morir solo potencia los siguientes {4} de daño infligidos a un boss"
 	}
 	"health drop on damage DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"A small health pack is dropped every {4} damage dealt to a boss"
+		"pt"		"Um kit médico pequeno cai a cada {4} de dano causado a um boss"
+		"es"		"Suelta un botiquín pequeño por cada {4} de daño infligido a un boss"
 	}
 	"resist effects stuns DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Ranged resistances effect boss stun duration (x{4})"
+		"pt"		"Resistências à distância afetam a duração dos atordoamentos do boss (x{4})"
+		"es"		"Las resistencias a distancia afectan a la duración de los aturdimientos del boss (x{4})"
 	}
 	"kill effects boss hits DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"On kill effects trigger when hitting a boss"
+		"pt"		"Efeitos ao abater são ativados ao acertar um boss"
+		"es"		"Los efectos al matar se activan al golpear a un boss"
 	}
 	"backstabs DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Backstabs deal a large amount of damage to a boss"
+		"pt"		"Backstabs causam muito dano a um boss"
+		"es"		"Las puñaladas por la espalda infligen mucho daño a un boss"
 	}
 	"disguise resistance DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Reduces damage from a boss while disguised"
+		"pt"		"Reduz o dano recebido de bosses enquanto disfarçado"
+		"es"		"Reduce el daño recibido de los jefes mientras estás disfrazado"
 	}
 	"sapper boss effect DISPLAY ONLY"
 	{
 		"#format"	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"Can be applied to a boss to reduce their damage for a short time"
+		"pt"		"Pode ser aplicado em um boss para reduzir o dano dele por um curto período"
+		"es"		"Se puede colocar en un boss para reducir su daño durante un breve tiempo"
 	}
 	"dmg taken from fall reduced"
 	{
 		"#format" 	"{1:s},{2:s},{3:s},{4:s}"
 		"en"		"{1}%% fall damage reduction"
+		"pt"		"{1}%% de redução no dano de queda"
+		"es"		"{1}%% de reducción del daño por caída"
 	}
 }
