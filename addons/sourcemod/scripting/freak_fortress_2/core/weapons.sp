@@ -888,7 +888,7 @@ void Weapons_ChangeMenu(int client, int time = MENU_TIME_FOREVER, int page = 0)
 			{
 				Menu menu = new Menu(Weapons_ChangeMenuH);
 				
-				menu.SetTitle(buffer);
+				menu.SetTitle("%s", buffer);
 				
 				if(time == MENU_TIME_FOREVER && Menu_BackButton(client))
 				{

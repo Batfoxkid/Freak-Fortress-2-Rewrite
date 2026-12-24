@@ -852,7 +852,7 @@ static Action Events_WinPanel(Event event, const char[] name, bool dontBroadcast
 				{
 					TF2Tools_GetTeamColor4(GetClientTeam(clients[i]), color);
 					SetHudTextParamsEx(-1.0, 0.5, 15.0, {255, 255, 255, 255}, color, Cvar[BonusroundTime].FloatValue < 14.0 ? 0 : 2, 3.0);
-					ShowSyncHudText(clients[i], TeamSyncHud[3], screen);
+					ShowSyncHudText(clients[i], TeamSyncHud[3], "%s", screen);
 				}
 			}
 		}

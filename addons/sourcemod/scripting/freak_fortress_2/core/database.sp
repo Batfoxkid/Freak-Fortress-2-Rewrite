@@ -128,7 +128,7 @@ static void Database_QueryCallback(Database db, any data, int numQueries, DBResu
 
 static void Database_QueryFail(Database db, any data, int numQueries, const char[] error, int failIndex, any[] queryData)
 {
-	PrintToServer(error);
+	PrintToServer("%s", error);
 }
 
 static void Database_SetupCallback(Database db, any data, int numQueries, DBResultSet[] results, any[] queryData)

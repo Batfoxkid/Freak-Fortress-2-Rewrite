@@ -2359,7 +2359,7 @@ void Bosses_PlayerRunCmd(int client, int buttons)
 						
 						if(rage < ragemin || Client(client).RageMode == 2)
 						{
-							ShowSyncHudText(client, PlayerHud, buffer);
+							ShowSyncHudText(client, PlayerHud, "%s", buffer);
 						}
 						else
 						{
@@ -2369,7 +2369,7 @@ void Bosses_PlayerRunCmd(int client, int buttons)
 					else if(buffer[1])
 					{
 						SetHudTextParams(-1.0, 0.78, 0.35, 255, 255, 255, 255, _, _, 0.01, 0.5);
-						ShowSyncHudText(client, PlayerHud, buffer);
+						ShowSyncHudText(client, PlayerHud, "%s", buffer);
 					}
 				}
 			}
