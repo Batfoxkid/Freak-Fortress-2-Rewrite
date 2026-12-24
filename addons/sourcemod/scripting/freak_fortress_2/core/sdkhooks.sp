@@ -550,6 +550,9 @@ static Action SDKHook_NormalSHook(int clients[MAXPLAYERS], int &numClients, char
 				return Plugin_Changed;
 			}
 			
+			// Nothing to replace it with, don't reuse this result for the next sound
+			SoundCache[0] = 0;
+			
 			if(Client(client).BlockVo)
 				return Plugin_Stop;
 			
