@@ -683,16 +683,19 @@ static bool LoadCharacter(const char[] character, int charset, const char[] map,
 						if(size > length)
 							continue;
 						
-						char[] mapname = new char[length];
-						snap.GetKey(i, mapname, length);
-						cfgsub.GetArray(mapname, val, sizeof(val));
+						char[] key = new char[length];
+						snap.GetKey(i, key, length);
+						cfgsub.GetArray(key, val, sizeof(val));
 						if(val.tag != KeyValType_Value)
 							continue;
+						
+						char[] mapname = new char[length];
+						strcopy(mapname, length, key);
 						
 						int amount = ReplaceString(mapname, length, "*", NULL_STRING);
 						if(StrEqual(map, mapname, false) || (amount == 1 && !StrContains(map, mapname, false)) || (amount > 1 && StrContains(map, mapname, false) != -1))
 						{
-							cfgsub.GetBool(val.data, precache, false);
+							cfgsub.GetBool(key, precache, false);
 							size = length;
 						}
 					}
