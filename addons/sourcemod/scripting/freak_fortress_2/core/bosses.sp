@@ -1739,17 +1739,22 @@ bool Bosses_GetBossName(int special, char[] buffer, int length, int lang = -1, c
 
 bool Bosses_GetBossNameCfg(ConfigMap cfg, char[] buffer, int length, int lang = -1, const char[] string = "name")
 {
+	bool found;
+	
 	if(lang != -1)
 	{
 		GetLanguageInfo(lang, buffer, length);
 		Format(buffer, length, "%s_%s", string, buffer);
-		if(!cfg.Get(buffer, buffer, length) && !cfg.Get(string, buffer, length))
-			buffer[0] = 0;
+		found = view_as<bool>(cfg.Get(buffer, buffer, length));
+
+		if(!found)
+		{
+			Format(buffer, lenght, "%s_en", string);
+			found = view_as<bool>(cfg.Get(buffer, buffer, length));
+		}	
 	}
-	else if(!cfg.Get(string, buffer, length))
-	{
+	if(!found && !cfg.Get(string, buffer, length))
 		buffer[0] = 0;
-	}
 	
 	ReplaceString(buffer, length, "\\n", "\n");
 	ReplaceString(buffer, length, "\\t", "\t");
