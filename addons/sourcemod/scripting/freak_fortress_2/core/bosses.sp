@@ -1749,7 +1749,7 @@ bool Bosses_GetBossNameCfg(ConfigMap cfg, char[] buffer, int length, int lang = 
 
 		if(!found)
 		{
-			Format(buffer, lenght, "%s_en", string);
+			Format(buffer, length, "%s_en", string);
 			found = view_as<bool>(cfg.Get(buffer, buffer, length));
 		}	
 	}
