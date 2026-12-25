@@ -3292,7 +3292,7 @@ static void DisableSubplugins()
 		{
 			PluginsEnabled = false;
 
-			StrCat(folder, sizeof(folder), "\\");
+			int length = strlen(folder);
 
 			ArrayList list = new ArrayList(PLATFORM_MAX_PATH);
 			
@@ -3303,7 +3303,8 @@ static void DisableSubplugins()
 			{
 				Handle plugin = ReadPlugin(iter);
 				GetPluginFilename(plugin, filename, sizeof(filename));
-				if(!StrContains(filename, folder, false))
+				// Windows uses backslashes, Linux uses forward slashes
+				if(!StrContains(filename, folder, false) && (filename[length] == '/' || filename[length] == '\\'))
 					list.PushString(filename);
 			}
 			delete iter;
