@@ -311,45 +311,7 @@ static stock void GetToken(LexState ls, const char[] expression, bool &res=true)
 			case ' ', '\t', '\n', '\r': {
 				ls.i++;
 			}
-			case '0': { /// possible hex, octal, binary, or float.
-				ls.tok.tag = TokenNum;
-				ls.i++;
-				switch( expression[ls.i] ) {
-					/*
-					case 'b', 'B': {
-						/// Binary.
-						ls.i++;
-						if( LexBinary(ls, expression) ) {
-							ls.tok.val = StringToInt(ls.tok.lexeme, 2) + 0.0;
-						}
-						return;
-					}
-					case 'o', 'O': {
-						/// Octal.
-						ls.i++;
-						if( LexOctal(ls, expression) ) {
-							ls.tok.val = StringToInt(ls.tok.lexeme, 8) + 0.0;
-						}
-						return;
-					}
-					case 'x', 'X': {
-						/// Hex.
-						ls.i++;
-						if( LexHex(ls, expression) ) {
-							ls.tok.val = StringToInt(ls.tok.lexeme, 16) + 0.0;
-						}
-						return;
-					}*/
-					case '.', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9': {
-						/// Decimal/Float.
-						if( LexDec(ls, expression) ) {
-							ls.tok.val = StringToFloat(ls.tok.lexeme);
-						}
-						return;
-					}
-				}
-			}
-			case '.', '1', '2', '3', '4', '5', '6', '7', '8', '9': {
+			case '.', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9': {
 				ls.tok.tag = TokenNum;
 				/// Decimal/Float.
 				if( LexDec(ls, expression) ) {
