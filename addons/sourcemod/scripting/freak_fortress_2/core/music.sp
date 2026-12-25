@@ -593,6 +593,7 @@ static void PlaylistMenu(int client, int page = 0)
 	
 	Menu menu = new Menu(Music_PlaylistMenuH);
 	
+	SetGlobalTransTarget(client);
 	menu.SetTitle("%t", "Music Menu");
 	
 	// We're just gonna use special indexes, may later use the actual config
