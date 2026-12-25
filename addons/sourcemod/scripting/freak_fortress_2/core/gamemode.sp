@@ -603,9 +603,9 @@ void Gamemode_RoundStart()
 						Format(buffer, sizeof(buffer), "%s %t", buffer, "Rank Debuff", RoundFloat((multi - 1.0) * 100.0));
 				}
 
-				FPrintToChatEx(merc[a], boss[i], buffer);
+				FPrintToChatEx(merc[a], boss[i], "%s", buffer);
 				if(bosses == 1)
-					ShowGameText(merc[a], _, 0, buffer);
+					ShowGameText(merc[a], _, 0, "%s", buffer);
 			}
 		}
 
@@ -822,7 +822,7 @@ void Gamemode_RoundEnd(int winteam)
 			if(bytes > 2)
 			{
 				SetHudTextParamsEx(-1.0, pos, 15.0, {255, 255, 255, 255}, color, Cvar[BonusroundTime].FloatValue < 12.0 ? 0 : 2, 15.0 / float(bytes));
-				ShowSyncHudText(clients[a], TeamSyncHud[2], screen);
+				ShowSyncHudText(clients[a], TeamSyncHud[2], "%s", screen);
 			}
 		}
 	}
