@@ -3317,7 +3317,7 @@ static void DisableSubplugins()
 
 static bool IsNotExtraArg(const char[] key)
 {
-	if(StrContains(key, "time") == 0 || StrContains(key, "name") != -1 || StrContains(key, "artist") != -1 || StrContains(key, "vo") == 0 || StrContains(key, "slot") == 0)
+	if(StrContains(key, "time") == 0 || StrContains(key, "name") != -1 || StrContains(key, "artist") != -1 || StrContains(key, "vo") == 0 || StrContains(key, "slot") == 0 || StrContains(key, "_overlay") != -1)
 	{
 		if(StrContains(key, "/") == -1 && StrContains(key, "\\") == -1 && StrContains(key, ".") == -1)
 			return false;
