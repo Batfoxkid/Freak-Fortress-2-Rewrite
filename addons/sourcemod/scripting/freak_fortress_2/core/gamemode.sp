@@ -845,8 +845,9 @@ void Gamemode_RoundEnd(int winteam)
 		int index = 99;
 		for(int i; i < TFTeam_MAX; i++)
 		{
-			if(lowestIndex[i] < index)
+			if(lowestBoss[i] && lowestIndex[i] < index)
 			{
+				index = lowestIndex[i];
 				globalBoss = lowestBoss[i];
 				globalTeam = i;
 			}
